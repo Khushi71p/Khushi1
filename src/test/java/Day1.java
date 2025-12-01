@@ -1,18 +1,18 @@
 
+public class Main {
 
-String mainWindow = driver.getWindowHandle();
+    public static void main(String[] args) {
+        System.out.println("Hello from IntelliJ!");
 
-for(String window : driver.getWindowHandles()) {
+        int a = 10;
+        int b = 20;
+        int sum = addNumbers(a, b);
 
-        if(!window.equals(mainWindow)) {
-
-        driver.switchTo().window(window);
-
-        driver.close();
-
+        System.out.println("The sum of " + a + " and " + b + " is: " + sum);
     }
 
-            }
-
-            driver.switchTo().window(mainWindow);
-
+    // Simple method to add two numbers
+    public static int addNumbers(int x, int y) {
+        return x + y;
+    }
+}
